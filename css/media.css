@@ -1,0 +1,217 @@
+@media screen and (max-width: 1278px) {
+  .logo-text,
+  .nav li span,
+  .quick-actions span,
+  .sidebar h3 {
+    display: none;
+  }
+
+  .logo-icon i {
+    font-size: 20px;
+  }
+  .logo-icon {
+    width: 40px;
+    height: 40px;
+  }
+  .sidebar {
+    width: calc(4px * 16);
+    border-left: 1px solid #e5e7eb;
+    border-right: none;
+    left: auto;
+    right: 0;
+  }
+  .sidebar-inner {
+    padding: 12px;
+  }
+  .logo,
+  .nav ul li,
+  .nav ul li.active,
+  .sidebar-action-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .container {
+    grid-template-areas: none;
+    margin-right: 65px;
+    padding: 32px;
+    grid-template-columns: auto 1fr 1fr 1fr 1fr 1fr 1fr;
+  }
+  .sidebar {
+    grid-column: 1 /2;
+    grid-row: 1 /7;
+    width: 7%;
+  }
+  .header {
+    grid-column: 2 /8;
+    grid-row: 1;
+  }
+  .headerbar {
+    margin: 0;
+  }
+  .current-balance {
+    grid-column: 2 /4;
+    grid-row: 2;
+  }
+  .income-card {
+    grid-column: 4 /6;
+    grid-row: 2;
+  }
+
+  .expenses-card {
+    grid-column: 6 /8;
+    grid-row: 2;
+  }
+  .dashborad-widget {
+    grid-column: 2 /5;
+    grid-row: 3;
+  }
+  .income-vs-expenses-card {
+    grid-column: 5 /8;
+    grid-row: 3;
+  }
+  .transaction-card {
+    grid-column: 2 /8;
+    grid-row: 4;
+  }
+  .bills-card {
+    grid-column: 2 /5;
+    grid-row: 5;
+  }
+  .account-summery-card {
+    grid-column: 5 /8;
+    grid-row: 5;
+  }
+  .budget-overview-card {
+    grid-column: 2 /5;
+    grid-row: 6;
+  }
+  .payments-card {
+    grid-column: 5 /8;
+    grid-row: 6;
+  }
+  .income-vs-expenses-card .card-inner {
+    padding-block: 45px;
+  }
+  .account-summery-card .card-inner {
+    padding-bottom: 70px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .container {
+    grid-template-areas: none;
+    margin-right: 0;
+    padding: 0 16px;
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .header,
+  .current-balance,
+  .income-card,
+  .expenses-card,
+  .dashborad-widget,
+  .bills-card,
+  .income-vs-expenses-card,
+  .transaction-card,
+  .budget-overview-card,
+  .payments-card, .account-summery-card{
+    grid-column: 1;
+    grid-column-start: auto;
+    grid-column-end: auto;
+       grid-row-start: auto;
+    grid-row-end: auto;
+    grid-area: auto;
+  }
+  .sidebar {
+    display: none;
+  }
+  .header {
+    grid-row: 1;
+  }
+
+  .current-balance {
+    grid-row: 2;
+  }
+  .income-card {
+    grid-row: 3;
+  }
+
+  .expenses-card {
+    grid-row: 4;
+  }
+  .dashborad-widget {
+    grid-row: 5;
+  }
+  .income-vs-expenses-card {
+    grid-row: 9;
+  }
+  .transaction-card {
+    grid-row: 6;
+  }
+  .bills-card {
+    grid-row: 7;
+  }
+  .account-summery-card {
+    grid-row: 10;
+  }
+  .budget-overview-card {
+    grid-row: 8;
+  }
+  .payments-card {
+    grid-row: 11;
+  }
+}
+
+@media screen and (max-width: 640px){
+    .header-left,.header-right{
+        display: none;
+    }
+ .header,
+  .current-balance,
+  .income-card,
+  .expenses-card,
+  .dashborad-widget,
+  .bills-card,
+  .income-vs-expenses-card,
+  .transaction-card,
+  .budget-overview-card,
+  .payments-card, .account-summery-card{
+   padding: 16px;
+  }
+
+  .logo-text{
+    display: block;
+  }
+  .logo-text h1{
+      font-size: 20px;
+  }
+  .headerbar,.header-left-sm, .header-mid-sm, .header-right-sm{
+    display: block;
+    margin-block: 10px;
+  }
+  .header-left-sm > div{
+    gap: 10px;
+    justify-content: flex-start;
+  }
+  .header-mid-sm > div{
+    justify-content: space-between;
+  }
+  .header-mid-sm .profile-info{
+    display: none;
+  }
+  .header-right-sm > div{
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .table-section{
+    overflow-x: auto ;
+  }
+  .transaction-card{
+    overflow: hidden;
+  }
+  table{
+    min-width: 600px;
+  }
+}
